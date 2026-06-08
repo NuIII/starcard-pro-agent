@@ -1,0 +1,7 @@
+com.starcard.framework.apilog.config.StarcardApiLogAutoConfiguration
+com.starcard.framework.jackson.config.StarcardJacksonAutoConfiguration
+com.starcard.framework.swagger.config.StarcardSwaggerAutoConfiguration
+com.starcard.framework.web.config.StarcardWebAutoConfiguration
+com.starcard.framework.xss.config.StarcardXssAutoConfiguration
+com.starcard.framework.banner.config.StarcardBannerAutoConfiguration
+com.starcard.framework.encrypt.config.StarcardApiEncryptAutoConfiguration

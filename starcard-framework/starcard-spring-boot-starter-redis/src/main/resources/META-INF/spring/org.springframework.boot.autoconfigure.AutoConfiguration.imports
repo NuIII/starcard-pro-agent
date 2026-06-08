@@ -1,0 +1,2 @@
+com.starcard.framework.redis.config.StarcardRedisAutoConfiguration
+com.starcard.framework.redis.config.StarcardCacheAutoConfiguration

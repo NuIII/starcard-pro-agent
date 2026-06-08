@@ -1,0 +1,2 @@
+com.starcard.framework.quartz.config.StarcardQuartzAutoConfiguration
+com.starcard.framework.quartz.config.StarcardAsyncAutoConfiguration

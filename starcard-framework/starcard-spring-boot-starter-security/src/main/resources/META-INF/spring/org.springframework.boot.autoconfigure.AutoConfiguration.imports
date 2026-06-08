@@ -1,0 +1,3 @@
+com.starcard.framework.security.config.StarcardSecurityAutoConfiguration
+com.starcard.framework.security.config.StarcardWebSecurityConfigurerAdapter
+com.starcard.framework.operatelog.config.StarcardOperateLogConfiguration

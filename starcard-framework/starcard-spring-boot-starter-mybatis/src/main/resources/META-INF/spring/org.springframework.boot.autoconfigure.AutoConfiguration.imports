@@ -1,0 +1,3 @@
+com.starcard.framework.datasource.config.StarcardDataSourceAutoConfiguration
+com.starcard.framework.mybatis.config.StarcardMybatisAutoConfiguration
+com.starcard.framework.translate.config.StarcardTranslateAutoConfiguration

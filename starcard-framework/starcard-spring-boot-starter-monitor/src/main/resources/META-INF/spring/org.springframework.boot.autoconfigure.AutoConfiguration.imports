@@ -1,0 +1,2 @@
+com.starcard.framework.tracer.config.StarcardTracerAutoConfiguration
+com.starcard.framework.tracer.config.StarcardMetricsAutoConfiguration

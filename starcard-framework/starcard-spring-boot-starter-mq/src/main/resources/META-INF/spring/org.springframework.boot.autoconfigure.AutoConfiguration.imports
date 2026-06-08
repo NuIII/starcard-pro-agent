@@ -1,0 +1,3 @@
+com.starcard.framework.mq.redis.config.StarcardRedisMQProducerAutoConfiguration
+com.starcard.framework.mq.redis.config.StarcardRedisMQConsumerAutoConfiguration
+com.starcard.framework.mq.rabbitmq.config.StarcardRabbitMQAutoConfiguration

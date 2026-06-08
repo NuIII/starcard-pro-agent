@@ -1,0 +1,2 @@
+com.starcard.framework.datapermission.config.StarcardDataPermissionAutoConfiguration
+com.starcard.framework.datapermission.config.StarcardDeptDataPermissionAutoConfiguration
