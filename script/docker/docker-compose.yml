@@ -1,0 +1,36 @@
+version: "3.4"
+
+name: starcard-agent-system
+
+services:
+
+  starcard-agent-mysql:
+    container_name: starcard-agent-mysql
+    image: mysql:8
+    command: --lower_case_table_names=1    
+    restart: unless-stopped
+    tty: true
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: starcard-agent
+      MYSQL_ROOT_PASSWORD: Nicholastse33~
+    volumes:
+      - ./mysql-data:/var/lib/mysql/
+      - ./sql/mysql/starcard-pro.sql:/docker-entrypoint-initdb.d/starcard-pro.sql:ro      
+      - ./mysqlconf/my.cnf:/etc/mysql/conf.d/my.cnf:ro  # 会被自动加载
+
+  starcard-agent-redis:
+    container_name: starcard-agent-redis
+    image: redis:6-alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./redis-data:/data
+
+volumes:
+  mysql:
+    driver: local
+  redis:
+    driver: local
